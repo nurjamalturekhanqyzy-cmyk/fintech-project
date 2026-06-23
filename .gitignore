@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Деректер
+data/*.json
+*.db
+*.sqlite3
+
+# Локальды конфиг
+.env
+config_local.py
+
+# Logs
+*.log
+logs/
